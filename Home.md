@@ -1,0 +1,1 @@
+This a c# project. This is a mini-project. I have done this project on my own so this is not too big. In this Project, we have a custom page where we can order medicine, call an ambulance, and call the doctor. This project is based on customer view.
